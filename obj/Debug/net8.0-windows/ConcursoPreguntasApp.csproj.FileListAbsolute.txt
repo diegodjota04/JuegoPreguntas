@@ -1,0 +1,8 @@
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\PreguntaWindow.baml
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\QuestionsManagerWindow.baml
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\PreguntaWindow.g.cs
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\QuestionsManagerWindow.g.cs
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\diego\ConcursoPreguntasApp\obj\Debug\net8.0-windows\ConcursoPreguntasApp_MarkupCompile.cache

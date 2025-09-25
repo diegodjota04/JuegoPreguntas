@@ -1,0 +1,11 @@
+<Window x:Class="ConcursoPreguntasApp.ScoreChartWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:wf="clr-namespace:System.Windows.Forms.Integration;assembly=WindowsFormsIntegration"
+        xmlns:chart="clr-namespace:System.Windows.Forms.DataVisualization.Charting;assembly=System.Windows.Forms.DataVisualization"
+        Title="Gráfico de Puntuación" Height="350" Width="500">
+    <Grid>
+        <!-- Contenedor para elementos WinForms -->
+        <WindowsFormsHost x:Name="ChartHost" />
+    </Grid>
+</Window>
